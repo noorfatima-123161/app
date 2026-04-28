@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "997854212615",
+    "project_id": "reacttcf-46a93",
+    "storage_bucket": "reacttcf-46a93.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:997854212615:android:43eacede5bf6b820ad70a2",
+        "android_client_info": {
+          "package_name": "com.anonymous.reacttcf"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjgmvMVE8tHcQQJCPqTqS_qXxaOehgNsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
